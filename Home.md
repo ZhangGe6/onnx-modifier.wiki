@@ -7,5 +7,5 @@ Here is the design overview of `onnx-modifier`. Hope it can be helpful for someo
 </p>
 
 The core logics live in the following files:
-- [static/modifier.js](https://github.com/ZhangGe6/onnx-modifier/blob/master/static/modifier.js)
-- [onnx_modifier.py](https://github.com/ZhangGe6/onnx-modifier/blob/master/onnx_modifier.py)
+- [static/modifier.js](https://github.com/ZhangGe6/onnx-modifier/blob/master/onnx_modifier/static/modifier.js)
+- [onnx_modifier.py](https://github.com/ZhangGe6/onnx-modifier/blob/master/onnx_modifier/onnx_modifier.py)
